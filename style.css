@@ -1,0 +1,161 @@
+@charset "UTF-8";
+@font-face {
+    font-family: "android" ;
+    src: url("./fontes/idroid.otf") format("opentype");
+    font-weight: normal
+}
+
+@import url('https://fonts.googleapis.com/css2?family=Victor+Mono:ital,wght@0,100..700;1,100..700&display=swap');
+
+
+        body {
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+            margin: 0;
+            padding: 0;
+            background-color: #d2d39fc5;
+        }
+        aside {
+            background-color: lightgray;
+            padding: 25px;
+            margin: 40px;
+            border-radius: 8px;
+            box-shadow: 2px 2px 5px rgba(0, 0, 0, 0.1);
+        }
+  
+
+        
+        header {
+            background-color: #256327;
+            color: white;
+            padding: 10px 0;
+            text-align: left;
+        }
+        nav a {
+            
+            color: white;
+            text-decoration: none;
+            font-weight: bold;
+            padding: 10px;
+            border-radius: 5px;
+        }
+        nav a:hover {
+            background-color: #0c2b0d;
+            
+    
+        }
+         main h1 {
+            font-family: 'indroid', sans-serif;
+            text-align: center;
+            margin: 0;
+         }
+         
+         h1 {
+            font-family: bebas neue,cursive;
+            text-align: center;
+            margin-top: 15px;
+             
+        }
+        
+        main h2 { 
+            font-family: 'android', sans-serif;
+            font-size: 1em;
+            background-color: #1b5a1d2d;
+            color:rgb(26, 68, 37);
+            text-decoration: none;
+            font-weight: bold;
+    
+            }
+    
+        h3 {
+            background-color: #1b5a1d2d;
+            color: #032705;
+            text-decoration: none;
+            font-weight: bold;
+            font-size: 1.2em;
+        }
+        p {
+            font-family: Arial, Helvetica, sans-serif;
+            text-align: center;
+            font-size: 1em;
+        }
+        
+       main img {
+            width: 100%;
+        }  
+        
+        main img.pequena {
+            max-width: 350px;
+            display: block;
+            margin: auto;
+        }
+
+        div.video {
+            background-color: #183a19;
+            margin-bottom: 30px;
+            margin: 0px -20px 30px -20px;
+            padding: 20px;
+            padding-bottom: 59%;
+            position: relative; 
+
+        }
+        div.video iframe {
+            position: absolute;
+            top: 5%;
+            left: 5%;
+            width: 90%;
+            height: 90%;
+        }
+
+
+        main strong {
+            color: rgb(8, 87, 21);
+            font-weight: bold;
+        }
+
+        main a {
+            color: rgb(8, 87, 21);
+            background-color: #3f8842cc;
+            text-decoration: none;
+            font-weight: bold;
+        }
+
+        mark {
+            background-color: rgb(109, 156, 16);
+            color: white;
+             
+        }
+          footer {
+    background-color: #0f3b23;
+    text-align: center;
+    color: white;
+   padding: 1px;
+          }
+   ul {
+        column-count: 2; 
+        column-gap: 20px; 
+        list-style-type: initial ; 
+        padding-left: 20px; }
+
+        article > nav {
+   
+    background-color: #166d3db6;
+    border-radius: 5px;
+    box-shadow: 3px 2px 5px rgba(0, 0, 0, 0.425);
+    padding: 3px;
+    margin: 0;
+   color: white;
+
+  }
+    article {
+    background-color: #1e3122;
+    border-radius: 6px;
+    padding: 3px;
+    margin: 20px;}
+
+     
+  #mensagem {
+    text-align: center;
+  }
+   
+
+  
